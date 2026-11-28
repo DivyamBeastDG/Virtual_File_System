@@ -178,3 +178,5 @@ Contributions, suggestions and fixes are welcome. Please open issues for feature
 
 Acknowledgements
 - Built for educational purposes to illustrate core VFS concepts with a GUI frontend and a compact Python backend.
+
+
